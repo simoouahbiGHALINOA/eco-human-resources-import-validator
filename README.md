@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-human-resources-import-validator) | [README](https://github.com/simoouahbiGHALINOA/eco-human-resources-import-validator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-human-resources-import-validator/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Human Resources Import Validator** - Strict TypeScript validator for employee, leave, role and training imports.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-import-validator/](https://simoouahbighalinoa.github.io/eco-human-resources-import-validator/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
