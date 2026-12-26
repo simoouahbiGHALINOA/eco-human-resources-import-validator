@@ -25,3 +25,8 @@
 
 Ecosystem: https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem
 
+## Language Metrics
+
+<!-- language-metrics:start -->
+Generated during the build.
+<!-- language-metrics:end -->
